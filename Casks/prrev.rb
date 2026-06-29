@@ -4,22 +4,22 @@ cask "prrev" do
 
   on_macos do
     on_intel do
-      sha256 "908b42b6f8055dd40f205ef297f0839cb71a1170b1725b068900f62dac5cdd8d"
+      sha256 "5fdb9bbfafd89a486c350815a45d9e243c00c34044d49c22dde652b69f7e39e9"
       url "https://github.com/Astraxx04/pr-reviewer/releases/download/v#{version}/prrev_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "0ac2e678280959c3e4033111b91b012cec2c111ae387178e1a465977fe77e9bb"
+      sha256 "cb704a13b7b1fcb9238cb0e0a444d8b2d999df20e89107c25937b4bde6bf8976"
       url "https://github.com/Astraxx04/pr-reviewer/releases/download/v#{version}/prrev_#{version}_darwin_arm64.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "83f5ed56944dacb900c8bf3995d95b56b3aa46e7f4d2dc8f72351c666dc8db4c"
+      sha256 "72e8815399fd2fec3434e63f5804a405d7d599a3942985ecae0ad9200bb02eb5"
       url "https://github.com/Astraxx04/pr-reviewer/releases/download/v#{version}/prrev_#{version}_linux_amd64.tar.gz"
     end
     on_arm do
-      sha256 "f96b7934c61082ec00f08295b553942e032b8e151b03ef9369f80aac5401650e"
+      sha256 "88f159f5831a6a6f9cd5e4cb40a2dd445f46619ad9a5988339a6b07336afe1e1"
       url "https://github.com/Astraxx04/pr-reviewer/releases/download/v#{version}/prrev_#{version}_linux_arm64.tar.gz"
     end
   end
